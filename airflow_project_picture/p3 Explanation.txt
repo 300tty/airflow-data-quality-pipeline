@@ -1,0 +1,9 @@
+### Data Quality Check Results
+
+| check_name | status |
+|------------|--------|
+| unique_check_CustomerID | PASSED |
+| row_count | PASSED |
+| null_rate_Next_Month_Spend_USD | PASSED |
+| null_rate_Will_Purchase_Next_Month | PASSED |
+| null_rate_Made_Purchase_Last_Month | PASSED |
